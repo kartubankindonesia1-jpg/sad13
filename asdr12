@@ -1,0 +1,206 @@
+
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="...viewport-fit=cover"><meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0" name="viewport"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><meta http-equiv="pragma" content="no-cache"><meta http-equiv="cache-control" content="no-cache"><meta http-equiv="expires" content="0"><meta name="apple-touch-fullscreen" content="yes"><meta name="format-detection" content="telephone=no"><meta name="format-detection" content="email=no"><meta name="renderer" content="webkit"><meta name="HandheldFriendly" content="true"><meta name="MobileOptimized" content="320"><meta name="screen-orientation" content="portrait"><meta name="x5-orientation" content="portrait"><meta name="full-screen" content="yes"><meta name="x5-fullscreen" content="true"><meta name="browsermode" content="application"><meta name="x5-page-mode" content="app"><meta name="msapplication-tap-highlight" content="no"><meta name="mobile-web-app-capable" content="yes"><meta name="robots" content="noindex, nofollow"><script type="text/javascript">(function () {
+      //
+      window._ui_language = 'id';
+      window._Websocket = "";
+      window._Elesocket = "";
+      window._APPDownload = 'https://';
+      window._ImgPath = 'https://img.yilufaunres.com/';
+      window._ImgPath2 = 'https://static.178t.com/';
+      window._curr = 'IDR'; //
+      window._curr2 = 'Worldwide'; //
+
+      var b = window.location.hostname.split("");
+      var n = Number(b[b.length - 1]);
+      if (!isNaN(n)) {
+        if ((window.location.port == "80") || (window.location.port == "443") || (window.location.port == "")) {
+          window.location.href = "https://www.google.com/";
+          return;
+        }
+      }
+      if ((window.location.hostname.indexOf(":") != -1) == true) {
+        // window.location.href = "https://www.google.com/";
+        return;
+      }
+      window._ServerSrc = "/api/";
+      var l = localStorage.getItem("ui_language");
+      // var la = navigator.userLanguage || window.navigator.language || "";
+      // la = la.toLowerCase();
+      if (l != "") {
+        window._ui_language = l || 'id';
+      } else {
+        window._ui_language = 'id'// la.split('-')[0]
+      }
+      console.log('--------------------1', window._ui_language)
+      try {
+        sessionStorage.setItem('a', 'a');
+        sessionStorage.getItem('a');
+        sessionStorage.removeItem('a');
+      } catch (err) {
+        switch (window._ui_language) {
+          case 'cn':
+            alert('您的浏览器太旧或开启了无痕模式，请升级浏览器或退出无痕模式，给您带来的不便，表示抱歉！');
+            break;
+          case 'zh':
+            alert('您的瀏覽器太舊或開啟了無痕模式，請升級瀏覽器或退出無痕模式，給您帶來的不便，表示抱歉！');
+            break;
+          case 'th':
+            alert(
+              'เบราว์เซอร์ของคุณเก่าเกินไปหรือใช้โหมดไม่ระบุตัวตน โปรดอัปเกรดเบราว์เซอร์ของคุณหรือออกจากโหมดไม่ระบุตัวตน เราขออภัยในความไม่สะดวกที่อาจเกิดขึ้นกับคุณ!'
+            );
+            break;
+          default:
+            alert(
+              'Your browser is too old or the incognito mode is turned on. Please upgrade your browser or exit the incognito mode. Sorry for the inconvenience caused to you!'
+            );
+            break;
+        }
+      }
+      return;
+    })()</script><link href="https://storage.googleapis.com/union_static4/static/css/app.f487feb7da2845fc307c234aaa2c478e.1759716863996.css" rel="stylesheet"></head><body><div id="app"><noscript>ขออภัย JavaScript ถูกปิดใช้งานในเบราว์เซอร์ของคุณ<br>抱歉，您的瀏覽器已禁用JavaScript。<br>Sorry,JavaScript is disabled in your browser.</noscript><div id="loading_common" style="min-height: 100%;background: #fff0"><style>#l {
+          position: absolute;
+          left: 50%;
+          top: 50%;
+          margin: -30px 0 0 -30px;
+        }
+
+        @keyframes rotate {
+          0% {
+            transform: rotate(0deg);
+          }
+
+          100% {
+            transform: rotate(360deg);
+          }
+        }
+
+        .lo {
+          width: 60px;
+          height: 60px;
+          position: absolute;
+        }
+
+        .lo .po {
+          position: absolute;
+          left: 50%;
+          top: 50%;
+          margin-left: -2px;
+          width: 4px;
+          height: 50%;
+          transform-origin: 2px 0;
+          transform: rotate(0deg);
+          background-color: none;
+        }
+
+        .lo .po .i {
+          position: absolute;
+          width: 4px;
+          height: 4px;
+          background-color: #cc0033;
+          top: 70%;
+          left: 0;
+          border-radius: 2px;
+        }
+
+        .lo .po:nth-child(10n+1) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0s infinite;
+        }
+
+        .lo .po:nth-child(10n+2) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.09999999999999999s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.09999999999999999s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.09999999999999999s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.09999999999999999s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.09999999999999999s infinite;
+        }
+
+        .lo .po:nth-child(10n+3) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.19999999999999998s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.19999999999999998s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.19999999999999998s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.19999999999999998s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.19999999999999998s infinite;
+        }
+
+        .lo .po:nth-child(10n+4) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.3s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.3s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.3s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.3s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.3s infinite;
+        }
+
+        .lo .po:nth-child(10n+5) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.39999999999999997s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.39999999999999997s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.39999999999999997s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.39999999999999997s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.39999999999999997s infinite;
+        }
+
+        .lo .po:nth-child(10n+6) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.49999999999999994s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.49999999999999994s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.49999999999999994s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.49999999999999994s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.49999999999999994s infinite;
+        }
+
+        .lo .po:nth-child(10n+7) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.6s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.6s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.6s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.6s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.6s infinite;
+        }
+
+        .lo .po:nth-child(10n+8) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7s infinite;
+        }
+
+        .lo .po:nth-child(10n+9) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7999999999999999s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7999999999999999s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7999999999999999s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7999999999999999s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.7999999999999999s infinite;
+        }
+
+        .lo .po:nth-child(10n) {
+          -webkit-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.8999999999999999s infinite;
+          -moz-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.8999999999999999s infinite;
+          -o-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.8999999999999999s infinite;
+          -ms-animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.8999999999999999s infinite;
+          animation: rotate 1.4s cubic-bezier(0.1, 0.6, 0.9, 0.4) 0.8999999999999999s infinite;
+        }</style><div id="l" class="lo"><div class="po"><div class="i"></div></div><div class="po"><div class="i"></div></div><div class="po"><div class="i"></div></div><div class="po"><div class="i"></div></div><div class="po"><div class="i"></div></div><div class="po"><div class="i"></div></div><div class="po"><div class="i"></div></div><div class="po"><div class="i"></div></div></div></div></div><script type="text/javascript">window.onload = function () {
+      var u = navigator.userAgent;
+      if (u.indexOf("iPhone") > -1) {
+        document.addEventListener('touchstart', function (event) {
+          if (event.touches.length > 1) {
+            event.preventDefault();
+          }
+        });
+        var lastTouchEnd = 0;
+        document.addEventListener('touchend', function (event) {
+          var now = (new Date()).getTime();
+          if (now - lastTouchEnd <= 300) {
+            if (event.cancelable) {
+              event.preventDefault();
+            }
+          }
+          lastTouchEnd = now;
+        }, false);
+        document.addEventListener('gesturestart', function (event) {
+          event.preventDefault();
+        });
+      }
+    }</script><script type="text/javascript" src="https://storage.googleapis.com/union_static4/static/js/manifest.f50e498fd93acd104ea2.1759716863996.js"></script><script type="text/javascript" src="https://storage.googleapis.com/union_static4/static/js/vendor.3814ea0516aa981472dd.1759716863996.js"></script><script type="text/javascript" src="https://storage.googleapis.com/union_static4/static/js/app.ef8d67b6e70f2b05dfa7.1759716863996.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"13c35467bf784d5593b01660b3edc1fd","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
